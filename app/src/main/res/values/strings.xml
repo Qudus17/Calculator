@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="matrix_operations_title">Matrix Operations (Up to 4x4)</string>
+    <string name="matrix_size_label">Size: </string>
+    <string name="matrix_a_label">Matrix A</string>
+    <string name="matrix_b_label">Matrix B (Optional for Mult/Add)</string>
+    <string name="add_matrices">A + B</string>
+    <string name="multiply_matrices">A * B</string>
+    <string name="determinant_a">Det(A)</string>
+    <string name="inverse_a">Inv(A)</string>
+    <string name="transpose_a">Aᵀ</string>
+    <string name="result_label">Result:</string>
+    <string name="stats_title">Statistical Computations</string>
+    <string name="stats_input_instruction">Enter numbers separated by commas:</string>
+    <string name="stats_input_hint">e.g. 1, 2, 3.5, 4</string>
+    <string name="mean_label">Mean</string>
+    <string name="median_label">Median</string>
+    <string name="std_dev_label">Std Dev</string>
+    <string name="variance_label">Variance</string>
+    <string name="min_max_label">Min/Max</string>
+    <string name="sum_label">Sum</string>
+
+    <string-array name="matrix_sizes">
+        <item>2x2</item>
+        <item>3x3</item>
+        <item>4x4</item>
+    </string-array>
+</resources>
